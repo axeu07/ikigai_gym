@@ -20,6 +20,17 @@ Production build with the real domain (domain TO CONFIRM):
 NEXT_PUBLIC_SITE_URL=https://ikigaifitnessclub.com npm run build
 ```
 
+## Design mockups
+
+`mockups/` holds the client design directions. They are static pages and are not part of the site build.
+
+- `mockups/index.html`: page listing all three directions
+- **A · Ikigai Gym:** this site
+- **B · Find your Ikigai:** `mockups/website/c-ikigai/`
+- **C · Akari:** `mockups/website/a-akari/`
+
+Preview with `npx serve mockups` (a local server is needed; `file://` breaks the logo masks).
+
 ## Editing content
 
 - **Facts and copy:** `src/lib/content.ts`. Any value with `confirmed: false` shows a TO CONFIRM tag on the page. Flip it to `true` once the client confirms.
