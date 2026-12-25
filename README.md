@@ -22,14 +22,14 @@ NEXT_PUBLIC_SITE_URL=https://ikigaifitnessclub.com npm run build
 
 ## Design mockups
 
-`mockups/` holds the client design directions. They are static pages and are not part of the site build.
+`public/mockups/` holds the client design directions. They are static pages, published with the site at `/mockups/` (noindex) but not linked from it.
 
-- `mockups/index.html`: page listing all three directions
+- `public/mockups/index.html`: page listing all three directions
 - **A · Ikigai Gym:** this site
-- **B · Find your Ikigai:** `mockups/website/c-ikigai/`
-- **C · Akari:** `mockups/website/a-akari/`
+- **B · Find your Ikigai:** `public/mockups/website/c-ikigai/`
+- **C · Akari:** `public/mockups/website/a-akari/`
 
-Preview with `npx serve mockups` (a local server is needed; `file://` breaks the logo masks).
+Preview with `npx serve public/mockups` (a local server is needed; `file://` breaks the logo masks).
 
 ## Editing content
 

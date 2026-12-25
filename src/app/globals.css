@@ -1,6 +1,6 @@
 @import "tailwindcss";
 /* client design mockups live in this repo but must not feed classes into the site CSS */
-@source not "../../mockups";
+@source not "../../public/mockups";
 
 /* ── IKIGAI theme "Find your Ikigai": deep black, washi paper, one fiery ember accent ── */
 :root {
